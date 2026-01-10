@@ -1,4 +1,4 @@
-#Java Charting
+# Java Charting
 
 This was part of the group project to make a command line track team manager with file IO in Java without leveraging external libraries.
 
